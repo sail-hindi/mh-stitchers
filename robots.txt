@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sail-hindi.github.io/mh-stitchers/sitemap.xml
