@@ -21,7 +21,7 @@ Search the code for `TBD` to find each place.
 
 1. **Allow Google:** the site is a client preview, hidden from search engines. Remove the `noindex` line in `index.html` at the real launch.
    If it moves to its own domain, also replace `https://sail-hindi.github.io/mh-stitchers/` in `index.html`, `404.html`, `robots.txt` and `sitemap.xml`.
-2. **Shop-front photo:** save as `images/shop-front.webp` (1600 x 1000) and `images/shop-front-800.webp` (800 x 500). Then uncomment the hero image and its preload line in `index.html`, and use it for `og:image`, `twitter:image` and the JSON-LD `image`.
+2. **Design choice:** the client picks one of the designs in `samples/`. The shop-front photo is portrait and 592 pixels wide, so it is used in the About section. A wide photo would be needed for a full-width background.
 3. **Client approval** of the preview.
 
 ## Pending, can follow after launch
