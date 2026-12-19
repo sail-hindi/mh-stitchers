@@ -10,6 +10,7 @@ Single-page static website. Plain HTML, CSS and JavaScript, with no build step, 
 | `404.html` | "Page not found" page |
 | `robots.txt`, `sitemap.xml`, `favicon.ico` | Search engine files and browser icon |
 | `images/` | Optimised WebP photos used by the site |
+| `samples/` | Three design samples for the client to choose from. Delete after a design is chosen |
 | `originals/` | Untouched source photos. Not published (see `.gitignore`) |
 
 To preview, open `index.html` in a browser.
