@@ -28,7 +28,6 @@ Search the code for `TBD` to find each place.
 
 - The shop's own Google Maps pin: directions currently go to the landmark, Mian Medical Store (F424+PGW). With the pin, add the map embed and `geo` in the JSON-LD.
 - Own domain: the site starts on the free GitHub address. When a domain is bought, replace the address everywhere again.
-- Coat-pant and waistcoat stitching: FAQ entry is commented out.
 - Usual stitching time: the FAQ currently says the date is agreed with each order.
 - Google review link: the Reviews section is commented out. Add the profile link as `sameAs` too.
 - Straight photo of the shop board, to match the logo.
