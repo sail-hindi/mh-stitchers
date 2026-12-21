@@ -10,7 +10,6 @@ Single-page static website. Plain HTML, CSS and JavaScript, with no build step, 
 | `404.html` | "Page not found" page |
 | `robots.txt`, `sitemap.xml`, `favicon.ico` | Search engine files and browser icon |
 | `images/` | Optimised WebP photos used by the site |
-| `samples/` | Three design samples for the client to choose from. Delete after a design is chosen |
 | `originals/` | Untouched source photos. Not published (see `.gitignore`) |
 
 To preview, open `index.html` in a browser.
@@ -21,8 +20,7 @@ Search the code for `TBD` to find each place.
 
 1. **Allow Google:** the site is a client preview, hidden from search engines. Remove the `noindex` line in `index.html` at the real launch.
    If it moves to its own domain, also replace `https://sail-hindi.github.io/mh-stitchers/` in `index.html`, `404.html`, `robots.txt` and `sitemap.xml`.
-2. **Design choice:** the client picks one of the designs in `samples/`. The shop-front photo is portrait and 592 pixels wide, so it is used in the About section. A wide photo would be needed for a full-width background.
-3. **Client approval** of the preview.
+2. **Client approval** of the preview. The client chose design 3, "Rangeen" (maroon and marigold, kurtas on a clothes rail).
 
 ## Pending, can follow after launch
 
@@ -35,6 +33,8 @@ Search the code for `TBD` to find each place.
 - Interior photos.
 
 ## About the gallery photos
+
+The shop-front photo is portrait and 592 pixels wide, so it is used in the About section; a wide photo would be needed for a full-width background.
 
 The kurta photos were placed on a plain background, removing the workshop, hands and arms. The garments were not redrawn. The collar labels on the navy and light blue kurtas are blurred because their printed text or number did not read correctly.
 
