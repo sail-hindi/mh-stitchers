@@ -26,6 +26,16 @@
     }
   });
 
+  // FAQ language switch: both languages are in the HTML, this only shows one
+  var faq = document.getElementById('faq');
+  var langButtons = Array.prototype.slice.call(faq.querySelectorAll('.lang-switch button'));
+  langButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      faq.setAttribute('data-lang', button.getAttribute('data-lang'));
+      langButtons.forEach(function (b) { b.setAttribute('aria-pressed', String(b === button)); });
+    });
+  });
+
   // Gallery lightbox
   var dialog = document.querySelector('.lightbox');
   var links = Array.prototype.slice.call(document.querySelectorAll('.gallery a'));
@@ -41,7 +51,7 @@
     var thumb = links[current].querySelector('img');
     image.src = links[current].href;
     image.alt = thumb.alt;
-    caption.textContent = (thumb.dataset.caption || thumb.alt) + ' (' + links.length + ' میں سے ' + (current + 1) + ')';
+    caption.textContent = thumb.alt + ' (' + (current + 1) + ' of ' + links.length + ')';
   }
 
   links.forEach(function (link, i) {

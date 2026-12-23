@@ -2,7 +2,7 @@
 
 Single-page static website. Plain HTML, CSS and JavaScript, with no build step, backend or database.
 
-The visible text is in Urdu (right to left). The page title, meta description, H1, the four service names, the address and phone numbers stay in English.
+The site is in English. The FAQ is in Urdu and English: both are in `index.html`, Urdu is shown first, and the buttons above the questions switch language (`js/main.js`). The hero has one Urdu line and the WhatsApp message is in Urdu.
 
 | File | Purpose |
 |---|---|
