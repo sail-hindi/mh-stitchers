@@ -26,9 +26,9 @@ Search the code for `TBD` to find each place.
 
 ## Pending, can follow after launch
 
-- Map embed and `geo`: Get Directions now opens the shop's own Google Maps listing (cid 11819327274977061400). Still to add: the map embed, and `geo` (the shop's coordinates) in the JSON-LD.
+- Map embed: Get Directions opens the shop's own Google Maps listing (cid 11819327274977061400), which is also `hasMap` in the JSON-LD, together with `geo`. Still to add: the map embed.
 - Own domain: the site starts on the free GitHub address. When a domain is bought, replace the address everywhere again.
-- Google review link: the Reviews section is commented out. Add the profile link as `sameAs` too.
+- Google review link: the Reviews section is commented out.
 - Straight photo of the shop board, to match the logo.
 - Full-quality kurta photos. Current ones are 462 to 851 pixels wide.
 - Interior photos.
