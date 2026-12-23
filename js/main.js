@@ -41,7 +41,7 @@
     var thumb = links[current].querySelector('img');
     image.src = links[current].href;
     image.alt = thumb.alt;
-    caption.textContent = thumb.alt + ' (' + (current + 1) + ' of ' + links.length + ')';
+    caption.textContent = (thumb.dataset.caption || thumb.alt) + ' (' + links.length + ' میں سے ' + (current + 1) + ')';
   }
 
   links.forEach(function (link, i) {

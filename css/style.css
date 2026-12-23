@@ -77,9 +77,9 @@ address { font-style: normal; margin-bottom: 1.25rem; }
   .js .site-nav li + li { border-top: 1px dashed rgba(250, 246, 238, .2); }
 }
 @media (min-width: 1080px) {
-  .site-nav { order: 1; margin-left: auto; margin-right: 1rem; }
+  .site-nav { order: 1; margin-inline-start: auto; margin-inline-end: 1rem; }
   .header-actions { order: 2; }
-  .site-nav ul { display: flex; gap: 1.25rem; }
+  .site-nav ul { display: flex; gap: 1.5rem; }
   .site-nav a { min-width: 44px; justify-content: center; }
 }
 
@@ -90,7 +90,7 @@ address { font-style: normal; margin-bottom: 1.25rem; }
 .hero-content { padding-block: 3rem; }
 .hero h1 { color: var(--cream); font-size: clamp(2.1rem, 1.4rem + 3.4vw, 3.9rem); max-width: 15ch; margin-bottom: 1rem; }
 .hero-lead { font-size: 1.1rem; max-width: 34ch; }
-.urdu { font-family: "Noto Nastaliq Urdu", serif; font-size: 1.25rem; line-height: 2.4; color: var(--gold); text-align: left; margin-bottom: 1.25rem; }
+.urdu { font-size: 1.45rem; line-height: 2.3; color: var(--gold); margin-bottom: 1.25rem; }
 .stitch { width: 96px; border-top: 2px dashed var(--gold); margin-bottom: 1.25rem; }
 
 /* Sections */
@@ -107,7 +107,7 @@ address { font-style: normal; margin-bottom: 1.25rem; }
 .services .card { position: relative; padding: 2rem 1.75rem; transition: transform .2s; counter-increment: service; }
 .services .card:hover { transform: translateY(-4px); }
 .services .card::before { content: ""; position: absolute; inset: 8px; border: 1px dashed var(--gold); border-radius: 4px; pointer-events: none; }
-.services .card::after { content: "0" counter(service); position: absolute; top: 1.25rem; right: 1.5rem; font-family: var(--serif); color: var(--navy); }
+.services .card::after { content: "0" counter(service); position: absolute; top: 1.25rem; inset-inline-end: 1.5rem; font-family: var(--serif); color: var(--navy); }
 .card-icon { width: 48px; height: 48px; color: var(--navy); margin-bottom: 1rem; }
 .services p { margin: 0; }
 
@@ -120,9 +120,9 @@ address { font-style: normal; margin-bottom: 1.25rem; }
 
 /* How it works */
 .steps { display: grid; gap: 2rem; margin-top: 2rem; counter-reset: step; }
-.steps li { position: relative; padding-left: 4.25rem; counter-increment: step; }
-.steps li::before { content: counter(step); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--charcoal); color: var(--gold); font: 700 1.2rem var(--serif); }
-.steps li:not(:last-child)::after { content: ""; position: absolute; left: 23px; top: 54px; bottom: -26px; border-left: 2px dashed var(--gold); }
+.steps li { position: relative; padding-inline-start: 4.25rem; counter-increment: step; }
+.steps li::before { content: counter(step); position: absolute; inset-inline-start: 0; top: 0; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--charcoal); color: var(--gold); font: 700 1.2rem var(--serif); }
+.steps li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: 23px; top: 54px; bottom: -26px; border-inline-start: 2px dashed var(--gold); }
 .steps p { margin: 0; }
 
 /* About */
@@ -181,8 +181,8 @@ body:has(.lightbox[open]) { overflow: hidden; }
 @media (min-width: 900px) {
   .hero::after { background: linear-gradient(to right, rgba(28, 28, 30, .9) 55%, rgba(28, 28, 30, .45)); }
   .steps { grid-template-columns: repeat(4, 1fr); }
-  .steps li { padding: 4.25rem 0 0; }
-  .steps li:not(:last-child)::after { left: 58px; right: -22px; top: 23px; bottom: auto; border-left: 0; border-top: 2px dashed var(--gold); }
+  .steps li { padding: 4.25rem 0 0; padding-inline-start: 0; }
+  .steps li:not(:last-child)::after { inset-inline-start: 58px; inset-inline-end: -22px; top: 23px; bottom: auto; border-inline-start: 0; border-top: 2px dashed var(--gold); }
   .footer-grid { grid-template-columns: 1fr 1.6fr 1fr 1fr; }
 }
 /* Small phones and phones held sideways: keep both hero buttons in view */
@@ -191,9 +191,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .header-bar .logo { font-size: .85rem; gap: .3rem; }
   .header-bar .logo-crown { width: 34px; height: 27px; }
   .hero-content { padding-block: 2rem; }
-  .hero .btn-row { flex-wrap: nowrap; }
-  .hero .btn { flex: 1; padding-inline: .6rem; }
-  .urdu { font-size: 1.1rem; }
+  .urdu { font-size: 1.3rem; }
 }
 @media (max-height: 450px) {
   .hero-content { padding-block: 1rem; }
@@ -239,7 +237,28 @@ h1, h2, h3, .logo, .logo-mh { font-weight: 400; }
   .hero-art img { flex: 0 0 38%; margin-inline: -9%; margin-bottom: -3%; }
 }
 
+/* Urdu text (the body is lang="ur" dir="rtl"). Nastaliq needs tall lines, or the letters touch and get cut. */
+body[lang="ur"] { font-family: "Noto Nastaliq Urdu", serif; font-size: 1.15rem; line-height: 2.25; }
+h2:lang(ur), h3:lang(ur) { font-family: "Noto Nastaliq Urdu", serif; font-weight: 700; line-height: 2; }
+h2:lang(ur) { font-size: clamp(1.6rem, 1.3rem + 1.4vw, 2.3rem); }
+h3:lang(ur) { font-size: 1.3rem; }
+.site-footer h2:lang(ur) { font-size: 1.2rem; }
+.btn:lang(ur) { line-height: 2; padding-block: .35rem; }
+.site-nav a:lang(ur) { font-size: 1.1rem; }
+.lightbox figcaption { font-family: "Noto Nastaliq Urdu", serif; font-size: 1.05rem; line-height: 2.2; }
+#about .wrap { font-size: 1.2rem; }
+.copyright { font-size: 1rem; }
+/* English kept on purpose: H1, service names, address, phone numbers, the name */
+:where([lang="en"]) { font-family: Inter, system-ui, sans-serif; line-height: 1.65; }
+address:lang(en) { text-align: right; }
+.services h3:lang(en) { padding-inline-end: 2rem; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
+}
+/* Phones: the Urdu buttons are wider, so stack them full width instead of wrapping the words */
+@media (max-width: 479.98px) {
+  .hero .btn-row { flex-direction: column; align-items: stretch; gap: .6rem; }
+  .hero .btn { white-space: nowrap; }
 }

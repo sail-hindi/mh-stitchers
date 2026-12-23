@@ -2,6 +2,8 @@
 
 Single-page static website. Plain HTML, CSS and JavaScript, with no build step, backend or database.
 
+The visible text is in Urdu (right to left). The page title, meta description, H1, the four service names, the address and phone numbers stay in English.
+
 | File | Purpose |
 |---|---|
 | `index.html` | All page content, SEO tags and structured data |
@@ -26,7 +28,6 @@ Search the code for `TBD` to find each place.
 
 - The shop's own Google Maps pin: directions currently go to the landmark, Mian Medical Store (F424+PGW). With the pin, add the map embed and `geo` in the JSON-LD.
 - Own domain: the site starts on the free GitHub address. When a domain is bought, replace the address everywhere again.
-- Usual stitching time: the FAQ currently says the date is agreed with each order.
 - Google review link: the Reviews section is commented out. Add the profile link as `sameAs` too.
 - Straight photo of the shop board, to match the logo.
 - Full-quality kurta photos. Current ones are 462 to 851 pixels wide.
