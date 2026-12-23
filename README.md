@@ -26,7 +26,7 @@ Search the code for `TBD` to find each place.
 
 ## Pending, can follow after launch
 
-- The shop's own Google Maps pin: directions currently go to the landmark, Mian Medical Store (F424+PGW). With the pin, add the map embed and `geo` in the JSON-LD.
+- Map embed and `geo`: Get Directions now opens the shop's own Google Maps listing (cid 11819327274977061400). Still to add: the map embed, and `geo` (the shop's coordinates) in the JSON-LD.
 - Own domain: the site starts on the free GitHub address. When a domain is bought, replace the address everywhere again.
 - Google review link: the Reviews section is commented out. Add the profile link as `sameAs` too.
 - Straight photo of the shop board, to match the logo.
